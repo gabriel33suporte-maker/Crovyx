@@ -1,0 +1,17 @@
+{
+  "name": "vantix-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vantix — Web development studio portfolio with admin panel and automatic website previews",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "concurrently -n server,client -c green,cyan \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm run build --prefix client",
+    "start": "bash start.sh"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
